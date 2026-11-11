@@ -4,3 +4,4 @@ packages/*/dist/
 .nx/
 .env
 *.log
+/graphify-out/
