@@ -25,7 +25,7 @@
     "@arque/core": "0.16.0",
     "debug": "4.4.3",
     "lru-cache": "10.4.3",
-    "mongoose": "9.12.1"
+    "mongoose": "9.13.2"
   },
   "publishConfig": {
     "access": "public"
