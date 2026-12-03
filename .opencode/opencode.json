@@ -37,19 +37,19 @@
   "lsp": true,
   "agents": {
     "plan": {
-      "model": "openai/gpt-6.1-sol#high",
+      "model": "openai/gpt-6.2-astra-fast",
       "permissions": [
         { "action": "subagent", "resource": "operator", "effect": "deny" }
       ]
     },
     "build": {
-      "model": "openai/gpt-6-sol"
+      "model": "openai/gpt-6.2-sol-fast#medium"
     },
     "explore": {
       "model": "openai/gpt-6-luna#high"
     },
     "general": {
-      "model": "openai/gpt-6-luna"
+      "model": "openai/gpt-6.2-sol-fast"
     }
   }
 }

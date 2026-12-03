@@ -1,7 +1,7 @@
 ---
 description: Reviews plans for correctness and safety; may ask Scout to verify repository facts.
 mode: subagent
-model: opencode/deepseek-v4.1-flash#high
+model: opencode/deepseek-v4.1-flash
 permissions:
   - { action: '*', resource: '*', effect: deny }
   - { action: subagent, resource: scout, effect: allow }

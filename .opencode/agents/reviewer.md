@@ -1,7 +1,7 @@
 ---
 description: Reviews changes for correctness and regressions without editing files.
 mode: subagent
-model: openai/gpt-6.1-sol#xhigh
+model: openai/gpt-6.2-sol#xhigh
 permissions:
   - { action: edit, resource: '*', effect: deny }
   - { action: shell, resource: '*', effect: deny }

@@ -1,7 +1,7 @@
 ---
 description: Implements authorized plans in Build mode and reports ambiguities to the main agent.
 mode: subagent
-model: openai/gpt-6.1-sol#medium
+model: openai/gpt-6.2-sol-fast#medium
 permissions:
   - { action: question, resource: '*', effect: deny }
 ---

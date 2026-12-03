@@ -1,7 +1,7 @@
 ---
 description: Generates implementation plans and reports ambiguities to the main agent.
 mode: subagent
-model: openai/gpt-6.1-sol#xhigh
+model: openai/gpt-6.2-astra-fast#medium
 permissions:
   - { action: '*', resource: '*', effect: deny }
   - { action: subagent, resource: scout, effect: allow }
