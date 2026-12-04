@@ -24,7 +24,7 @@
   "dependencies": {
     "@arque/core": "0.16.0",
     "debug": "4.4.3",
-    "lru-cache": "10.4.3",
+    "lru-cache": "11.5.4",
     "mongoose": "9.13.2"
   },
   "publishConfig": {
