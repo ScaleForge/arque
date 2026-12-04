@@ -242,15 +242,15 @@ export class MongoStoreAdapter implements StoreAdapter {
         timeMultiple: 2,
         jitter: 'full',
         retry: (err) => {
-          const shouldRetry = RetrieableMongoErrorCodes.has(err.codeName);
+          const retry = RetrieableMongoErrorCodes.has(err.codeName);
 
-          if (shouldRetry) {
+          if (retry) {
             this.logger.warn('retry #finalizeAggregate: code=%s', err.codeName);
           } else {
             this.logger.error('error #finalizeAggregate: message=%s', err.message);
           }
 
-          return shouldRetry;
+          return retry;
         },
       },
     );
